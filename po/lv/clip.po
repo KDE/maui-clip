@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the maui-clip package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: maui-clip\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-06-08 09:47+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -41,7 +42,7 @@ msgstr "Mēģiniet citu vaicājumu"
 #: src/controllers/YouTube.qml:249
 #, kde-format
 msgid "Search videos..."
-msgstr "Meklēt video..."
+msgstr "Meklēt video…"
 
 #: src/main.cpp:100
 #, kde-format
@@ -61,7 +62,7 @@ msgstr "Vai dzēst datnes?"
 #: src/main.qml:83
 #, kde-format
 msgid "Are sure you want to delete %1 files"
-msgstr "Vai tiešām vēlaties dzēsta %1 datnes"
+msgstr "Vai tiešām vēlaties dzēst %1 datnes"
 
 #: src/main.qml:91
 #, kde-format
@@ -84,7 +85,7 @@ msgid ""
 "Enter any remote location, like YouTube video URLs, or from other services "
 "supported by MPV."
 msgstr ""
-"Ierakstiet jebkādu attālu atrašanās vietu, piemēram „YouTube“ vai cita "
+"Ierakstiet jebkādu attālu atrašanās vietu, piemēram, „YouTube“ vai cita "
 "pakalpojuma, ko atbalsta MPV, video adresi."
 
 #: src/main.qml:216
@@ -251,7 +252,7 @@ msgstr "Audio celiņi"
 #: src/views/player/Playlist.qml:22
 #, kde-format
 msgid "Add videos to the playlist."
-msgstr "Pievienot repertuāram video"
+msgstr "Pievienot video atskaņošanas sarakstam."
 
 #: src/views/SelectionBar.qml:34
 #, kde-format
@@ -271,17 +272,17 @@ msgstr "Birka"
 #: src/views/SelectionBar.qml:80
 #, kde-format
 msgid "Export"
-msgstr "Eksports"
+msgstr "Eksportēt"
 
 #: src/views/settings/SettingsDialog.qml:17
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/views/settings/SettingsDialog.qml:22
 #, kde-format
 msgid "Volume Step"
-msgstr "Sējuma solis"
+msgstr "Skaļuma solis"
 
 #: src/views/settings/SettingsDialog.qml:41
 #, kde-format
@@ -357,12 +358,12 @@ msgstr "Audio"
 #: src/views/settings/SettingsDialog.qml:137
 #, kde-format
 msgid "Preferred Language"
-msgstr "Priekšrokas valoda"
+msgstr "Vēlamā valoda"
 
 #: src/views/settings/SettingsDialog.qml:138
 #, kde-format
 msgid "Preferred language if available."
-msgstr "Priekšrokas valoda, ja pieejama."
+msgstr "Vēlamā valoda, ja pieejama."
 
 #: src/views/settings/SettingsDialog.qml:242
 #, kde-format
@@ -416,7 +417,7 @@ msgstr "Sākt meklēt tiešsaistes video."
 #: src/views/youtube/YouTubeView.qml:44
 #, kde-format
 msgid "Search..."
-msgstr "Meklēt..."
+msgstr "Meklēt…"
 
 #~ msgid "Playing mode"
 #~ msgstr "Atskaņošanas režīms"
